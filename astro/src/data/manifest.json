@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-13T06:22:33Z",
+  "generated_at": "2026-12-23T12:18:14Z",
   "org": "ebpro",
   "count": 115,
   "repos": [
@@ -21,7 +21,7 @@
       "status": "active",
       "formation": "cnam",
       "filiere": "mi-a2",
-      "pushed_at": "2026-11-07T17:20:00Z",
+      "pushed_at": "2026-11-19T21:54:26Z",
       "github_url": "https://github.com/ebpro/lecture-CNAM-MI_A2-PM44",
       "branches": [
         "chore/repair-solen-v1.3.42-quarto-utils-v1.3.45"
@@ -29,7 +29,7 @@
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-07T14:32:01Z",
+        "latest": "2026-11-19T21:54:25Z",
         "stable": null,
         "branches": {
           "chore/repair-solen-v1.3.42-quarto-utils-v1.3.45": "2026-11-01T11:39:05Z"
@@ -58,7 +58,7 @@
       "status": "active",
       "formation": "cnam",
       "filiere": "mi-a2",
-      "pushed_at": "2026-11-07T17:17:55Z",
+      "pushed_at": "2026-12-21T09:39:18Z",
       "github_url": "https://github.com/ebpro/lecture-CNAM-MI_A2-PO43",
       "branches": [
         "chore/repair-solen-v1.3.42-quarto-utils-v1.3.45"
@@ -66,10 +66,10 @@
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-07T14:31:58Z",
+        "latest": "2026-12-21T09:39:18Z",
         "stable": null,
         "branches": {
-          "chore/repair-solen-v1.3.42-quarto-utils-v1.3.45": "2026-11-01T15:49:07Z"
+          "chore/repair-solen-v1.3.42-quarto-utils-v1.3.45": "2026-12-20T12:32:21Z"
         }
       },
       "releases_live": false,
@@ -94,7 +94,7 @@
       "status": "active",
       "formation": "utln",
       "filiere": "lp-ecmn",
-      "pushed_at": "2026-11-07T10:40:05Z",
+      "pushed_at": "2026-12-15T17:49:51Z",
       "github_url": "https://github.com/ebpro/lecture-UTLN-LP_ECMN-WebLang",
       "branches": [
         "chore/elotip-after-hidden-fix",
@@ -107,7 +107,7 @@
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-07T10:34:59Z",
+        "latest": "2026-12-15T06:03:56Z",
         "stable": null,
         "branches": {
           "chore/elotip-after-hidden-fix": "2026-10-19T09:55:45Z",
@@ -140,7 +140,7 @@
       "status": "active",
       "formation": "utln",
       "filiere": "m1-info-math",
-      "pushed_at": "2026-11-07T10:40:01Z",
+      "pushed_at": "2026-11-19T23:20:22Z",
       "github_url": "https://github.com/ebpro/lecture-UTLN-M1_Info_Math-DEV-ADV",
       "branches": [
         "chore/repair-solen-v1.3.42-quarto-utils-v1.3.45",
@@ -149,7 +149,7 @@
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-07T10:35:00Z",
+        "latest": "2026-11-19T23:20:08Z",
         "stable": null,
         "branches": {
           "chore/repair-solen-v1.3.42-quarto-utils-v1.3.45": "2026-11-01T11:39:24Z",
@@ -177,7 +177,7 @@
       "status": "active",
       "formation": "utln",
       "filiere": "m1-info-math",
-      "pushed_at": "2026-11-12T19:51:39Z",
+      "pushed_at": "2026-12-14T21:03:19Z",
       "github_url": "https://github.com/ebpro/lecture-UTLN-M1_Info_Math-DEV-OOCOL",
       "branches": [
         "feature/retone-2027"
@@ -185,7 +185,7 @@
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-12T19:32:33Z",
+        "latest": "2026-12-14T21:03:18Z",
         "stable": null,
         "branches": {
           "feature/retone-2027": "2026-10-31T08:18:40Z"
@@ -213,7 +213,7 @@
       "status": "active",
       "formation": "utln",
       "filiere": "m2-info-math",
-      "pushed_at": "2026-11-12T18:23:31Z",
+      "pushed_at": "2026-11-19T21:54:32Z",
       "github_url": "https://github.com/ebpro/lecture-UTLN-M2_Info_Math-DEV-EXP",
       "branches": [
         "chore/repair-solen-v1.3.42-quarto-utils-v1.3.45"
@@ -221,7 +221,7 @@
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-12T17:59:40Z",
+        "latest": "2026-11-19T21:54:30Z",
         "stable": null,
         "branches": {
           "chore/repair-solen-v1.3.42-quarto-utils-v1.3.45": "2026-11-01T15:49:10Z"
@@ -246,7 +246,7 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-07T17:14:31Z",
+      "pushed_at": "2026-11-19T21:30:52Z",
       "github_url": "https://github.com/ebpro/notebook-ci",
       "branches": [
         "chore/repair-solen-v1.3.42-quarto-utils-v1.3.45",
@@ -258,7 +258,7 @@
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-07T14:32:07Z",
+        "latest": "2026-11-19T21:30:50Z",
         "stable": null,
         "branches": {
           "chore/repair-solen-v1.3.42-quarto-utils-v1.3.45": "2026-11-01T15:49:13Z",
@@ -289,7 +289,7 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-07T17:16:06Z",
+      "pushed_at": "2026-11-24T05:55:56Z",
       "github_url": "https://github.com/ebpro/notebook-containers-intro",
       "branches": [
         "chore/repair-solen-v1.3.42-quarto-utils-v1.3.45"
@@ -297,7 +297,7 @@
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-07T14:32:09Z",
+        "latest": "2026-11-23T17:15:36Z",
         "stable": null,
         "branches": {
           "chore/repair-solen-v1.3.42-quarto-utils-v1.3.45": "2026-11-01T15:49:15Z"
@@ -325,7 +325,7 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-01T15:49:20Z",
+      "pushed_at": "2026-11-19T21:38:37Z",
       "github_url": "https://github.com/ebpro/notebook-dev-web",
       "branches": [
         "chore/repair-solen-v1.3.42-quarto-utils-v1.3.45",
@@ -345,7 +345,7 @@
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-10-27T10:28:25Z",
+        "latest": "2026-11-19T21:38:16Z",
         "stable": null,
         "branches": {
           "chore/repair-solen-v1.3.42-quarto-utils-v1.3.45": "2026-11-01T15:49:18Z",
@@ -410,7 +410,7 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-07T10:39:47Z",
+      "pushed_at": "2026-12-22T12:07:38Z",
       "github_url": "https://github.com/ebpro/notebook-git",
       "branches": [
         "feature/retone-2027-git",
@@ -419,7 +419,7 @@
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-07T10:35:03Z",
+        "latest": "2026-12-22T09:07:18Z",
         "stable": null,
         "branches": {
           "feature/retone-2027-git": "2026-10-19T13:19:34Z",
@@ -446,7 +446,7 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-09T17:47:10Z",
+      "pushed_at": "2026-11-19T21:07:04Z",
       "github_url": "https://github.com/ebpro/notebook-java-after8",
       "branches": [
         "chore/repair-solen-v1.3.42-quarto-utils-v1.3.45",
@@ -456,7 +456,7 @@
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-09T07:15:32Z",
+        "latest": "2026-11-19T21:04:10Z",
         "stable": null,
         "branches": {
           "chore/repair-solen-v1.3.42-quarto-utils-v1.3.45": "2026-11-01T15:49:23Z",
@@ -486,13 +486,13 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-09T17:46:56Z",
+      "pushed_at": "2026-11-19T20:29:19Z",
       "github_url": "https://github.com/ebpro/notebook-java-annotations",
       "branches": [],
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-09T07:15:33Z",
+        "latest": "2026-11-19T19:15:35Z",
         "stable": null,
         "branches": {}
       },
@@ -515,7 +515,7 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-12T17:52:46Z",
+      "pushed_at": "2026-11-19T22:59:43Z",
       "github_url": "https://github.com/ebpro/notebook-java-asynchronous",
       "branches": [
         "master"
@@ -523,7 +523,7 @@
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-12T17:50:03Z",
+        "latest": "2026-11-19T18:36:17Z",
         "stable": null,
         "branches": {
           "master": "2024-11-23T08:33:18Z"
@@ -549,13 +549,13 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-10T11:30:39Z",
+      "pushed_at": "2026-11-19T18:54:35Z",
       "github_url": "https://github.com/ebpro/notebook-java-bases",
       "branches": [],
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-10T11:20:01Z",
+        "latest": "2026-11-19T18:44:51Z",
         "stable": null,
         "branches": {}
       },
@@ -579,13 +579,13 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-09T17:47:02Z",
+      "pushed_at": "2026-11-19T21:07:08Z",
       "github_url": "https://github.com/ebpro/notebook-java-beanvalidation",
       "branches": [],
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-09T07:15:35Z",
+        "latest": "2026-11-19T21:04:10Z",
         "stable": null,
         "branches": {}
       },
@@ -638,7 +638,7 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-09T18:48:00Z",
+      "pushed_at": "2026-11-19T21:06:13Z",
       "github_url": "https://github.com/ebpro/notebook-java-collections",
       "branches": [
         "feature/retone-2027",
@@ -647,7 +647,7 @@
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-08T13:04:11Z",
+        "latest": "2026-11-19T21:04:11Z",
         "stable": null,
         "branches": {
           "feature/retone-2027": "2026-10-19T12:37:32Z",
@@ -703,13 +703,13 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-10-27T10:28:44Z",
+      "pushed_at": "2026-11-19T21:30:43Z",
       "github_url": "https://github.com/ebpro/notebook-java-exceptions",
       "branches": [],
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-10-27T10:28:43Z",
+        "latest": "2026-11-19T21:30:41Z",
         "stable": null,
         "branches": {}
       },
@@ -733,7 +733,7 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-12T21:15:58Z",
+      "pushed_at": "2026-11-19T18:54:15Z",
       "github_url": "https://github.com/ebpro/notebook-java-heritage",
       "branches": [
         "feature/upgrade-2026"
@@ -741,7 +741,7 @@
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-12T21:04:58Z",
+        "latest": "2026-11-19T18:44:50Z",
         "stable": null,
         "branches": {
           "feature/upgrade-2026": "2026-10-15T00:20:08Z"
@@ -755,12 +755,12 @@
       "description": "Corrige executable du TP heritage — reserve aux enseignants",
       "topics": [],
       "category": "notebook",
-      "default_branch": "master",
+      "default_branch": "main",
       "private": true,
       "status": null,
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-12T21:50:05Z",
+      "pushed_at": "2026-11-13T12:07:25Z",
       "github_url": "https://github.com/ebpro/notebook-java-heritage-corrige",
       "branches": [],
       "latest_vtag": null,
@@ -790,7 +790,7 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-07T17:14:23Z",
+      "pushed_at": "2026-11-19T18:54:08Z",
       "github_url": "https://github.com/ebpro/notebook-java-install",
       "branches": [
         "feature/retone-2027-java",
@@ -799,7 +799,7 @@
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-07T14:32:11Z",
+        "latest": "2026-11-19T18:44:39Z",
         "stable": null,
         "branches": {
           "feature/retone-2027-java": "2026-10-18T08:13:12Z",
@@ -825,13 +825,13 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-09T18:47:16Z",
+      "pushed_at": "2026-11-19T20:29:34Z",
       "github_url": "https://github.com/ebpro/notebook-java-introduction",
       "branches": [],
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-09T17:27:51Z",
+        "latest": "2026-11-19T20:28:51Z",
         "stable": null,
         "branches": {}
       },
@@ -854,13 +854,13 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-09T18:47:03Z",
+      "pushed_at": "2026-11-19T18:54:29Z",
       "github_url": "https://github.com/ebpro/notebook-java-io",
       "branches": [],
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-09T17:27:50Z",
+        "latest": "2026-11-19T18:44:50Z",
         "stable": null,
         "branches": {}
       },
@@ -884,13 +884,13 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-10-27T10:34:38Z",
+      "pushed_at": "2026-11-19T21:38:36Z",
       "github_url": "https://github.com/ebpro/notebook-java-java101",
       "branches": [],
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-10-27T10:34:36Z",
+        "latest": "2026-11-19T21:38:16Z",
         "stable": null,
         "branches": {}
       },
@@ -914,13 +914,13 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-09T17:18:33Z",
+      "pushed_at": "2026-11-19T20:29:40Z",
       "github_url": "https://github.com/ebpro/notebook-java-javafx",
       "branches": [],
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-09T06:32:29Z",
+        "latest": "2026-11-19T20:28:51Z",
         "stable": null,
         "branches": {}
       },
@@ -976,7 +976,7 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-11T21:21:59Z",
+      "pushed_at": "2026-11-19T23:05:27Z",
       "github_url": "https://github.com/ebpro/notebook-java-jdbc",
       "branches": [
         "feature/retone-2027"
@@ -984,7 +984,7 @@
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-11T20:59:47Z",
+        "latest": "2026-11-19T23:05:07Z",
         "stable": null,
         "branches": {
           "feature/retone-2027": "2026-10-18T10:10:15Z"
@@ -1010,7 +1010,7 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-07T17:17:41Z",
+      "pushed_at": "2026-11-19T21:30:29Z",
       "github_url": "https://github.com/ebpro/notebook-java-jee",
       "branches": [
         "feat/java-cdi-intro-restructure-2026",
@@ -1023,7 +1023,7 @@
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-07T14:32:15Z",
+        "latest": "2026-11-19T21:30:27Z",
         "stable": null,
         "branches": {
           "feat/java-cdi-intro-restructure-2026": "2026-10-07T22:12:33Z",
@@ -1055,13 +1055,13 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-09T17:33:37Z",
+      "pushed_at": "2026-11-19T21:06:08Z",
       "github_url": "https://github.com/ebpro/notebook-java-jpa",
       "branches": [],
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-09T07:14:34Z",
+        "latest": "2026-11-19T20:28:52Z",
         "stable": null,
         "branches": {}
       },
@@ -1084,13 +1084,13 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-09T18:47:29Z",
+      "pushed_at": "2026-11-19T21:30:34Z",
       "github_url": "https://github.com/ebpro/notebook-java-maven",
       "branches": [],
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-09T17:27:55Z",
+        "latest": "2026-11-19T21:30:32Z",
         "stable": null,
         "branches": {}
       },
@@ -1177,13 +1177,13 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-09T17:33:13Z",
+      "pushed_at": "2026-11-19T21:30:48Z",
       "github_url": "https://github.com/ebpro/notebook-java-restfulws",
       "branches": [],
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-09T07:14:31Z",
+        "latest": "2026-11-19T21:30:46Z",
         "stable": null,
         "branches": {}
       },
@@ -1206,13 +1206,13 @@
       "status": "partial",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-01T23:45:02Z",
+      "pushed_at": "2026-11-19T21:07:12Z",
       "github_url": "https://github.com/ebpro/notebook-java-revisions",
       "branches": [],
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-01T23:45:00Z",
+        "latest": "2026-11-19T21:04:11Z",
         "stable": null,
         "branches": {}
       },
@@ -1234,13 +1234,13 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-09T17:18:44Z",
+      "pushed_at": "2026-11-19T18:54:42Z",
       "github_url": "https://github.com/ebpro/notebook-java-serialisation",
       "branches": [],
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-09T06:33:13Z",
+        "latest": "2026-11-19T18:44:51Z",
         "stable": null,
         "branches": {}
       },
@@ -1323,13 +1323,13 @@
       "status": "stub",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-01T21:01:42Z",
+      "pushed_at": "2026-11-19T21:20:56Z",
       "github_url": "https://github.com/ebpro/notebook-microservices-101",
       "branches": [],
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-01T21:01:40Z",
+        "latest": "2026-11-19T21:04:11Z",
         "stable": null,
         "branches": {}
       },
@@ -1353,13 +1353,13 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-09T17:47:16Z",
+      "pushed_at": "2026-11-19T21:30:39Z",
       "github_url": "https://github.com/ebpro/notebook-mobiledev-101",
       "branches": [],
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-09T07:14:35Z",
+        "latest": "2026-11-19T21:30:36Z",
         "stable": null,
         "branches": {}
       },
@@ -1384,7 +1384,7 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-10-27T10:34:18Z",
+      "pushed_at": "2026-11-19T23:08:44Z",
       "github_url": "https://github.com/ebpro/notebook-quarto-sample",
       "branches": [],
       "latest_vtag": null,
@@ -1412,7 +1412,7 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-09T17:18:55Z",
+      "pushed_at": "2026-11-19T18:54:22Z",
       "github_url": "https://github.com/ebpro/notebook-revision-java",
       "branches": [
         "feature/upgrade-2026"
@@ -1420,7 +1420,7 @@
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-09T06:33:26Z",
+        "latest": "2026-11-19T18:44:50Z",
         "stable": null,
         "branches": {
           "feature/upgrade-2026": "2026-10-14T14:40:36Z"
@@ -1444,13 +1444,13 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-10T20:02:03Z",
+      "pushed_at": "2026-11-19T22:40:14Z",
       "github_url": "https://github.com/ebpro/notebook-revision-shell",
       "branches": [],
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-10T16:54:56Z",
+        "latest": "2026-11-19T22:40:10Z",
         "stable": null,
         "branches": {}
       },
@@ -1473,13 +1473,13 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-11T19:20:17Z",
+      "pushed_at": "2026-11-19T23:06:16Z",
       "github_url": "https://github.com/ebpro/notebook-revision-sql",
       "branches": [],
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-11T18:17:12Z",
+        "latest": "2026-11-19T23:05:56Z",
         "stable": null,
         "branches": {}
       },
@@ -1503,13 +1503,13 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-10T18:27:23Z",
+      "pushed_at": "2026-11-19T22:40:36Z",
       "github_url": "https://github.com/ebpro/notebook-se-101",
       "branches": [],
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-10T17:22:43Z",
+        "latest": "2026-11-19T22:40:28Z",
         "stable": null,
         "branches": {}
       },
@@ -1731,7 +1731,7 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-07T10:40:10Z",
+      "pushed_at": "2026-11-19T21:38:34Z",
       "github_url": "https://github.com/ebpro/lab-quarto-lookandfeel",
       "branches": [
         "chore/repair-solen-v1.3.42-quarto-utils-v1.3.45"
@@ -1739,7 +1739,7 @@
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-07T10:34:58Z",
+        "latest": "2026-11-19T21:38:16Z",
         "stable": null,
         "branches": {
           "chore/repair-solen-v1.3.42-quarto-utils-v1.3.45": "2026-11-01T16:16:51Z"
@@ -2665,7 +2665,7 @@
       "status": "frozen",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-01-26T21:54:27Z",
+      "pushed_at": "2026-12-15T11:40:58Z",
       "github_url": "https://github.com/ebpro/demo-simple-sensors",
       "branches": [
         "dependabot/maven/org.assertj-assertj-core-3.27.7"
@@ -2673,7 +2673,7 @@
       "latest_vtag": null,
       "dates": {
         "latest_ref": "develop",
-        "latest": "2024-12-20T13:22:59Z",
+        "latest": "2026-12-15T11:40:54Z",
         "stable": null,
         "branches": {
           "dependabot/maven/org.assertj-assertj-core-3.27.7": "2026-01-26T21:54:27Z"
@@ -2957,15 +2957,29 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-09-25T18:43:26Z",
+      "pushed_at": "2026-12-22T19:07:23Z",
       "github_url": "https://github.com/ebpro/quarkus-ms-platform",
-      "branches": [],
-      "latest_vtag": "v1.0.0",
+      "branches": [
+        "agent/QMP-1",
+        "agent/QMP-2",
+        "agent/QMP-3",
+        "agent/QMP-6",
+        "agent/QMP-9",
+        "release/1.0.6"
+      ],
+      "latest_vtag": "v1.0.10",
       "dates": {
         "latest_ref": null,
         "latest": null,
-        "stable": "2026-09-25T18:41:57Z",
-        "branches": {}
+        "stable": "2026-12-16T14:40:27Z",
+        "branches": {
+          "agent/QMP-1": "2026-12-14T20:18:26Z",
+          "agent/QMP-2": "2026-12-14T20:24:04Z",
+          "agent/QMP-3": "2026-12-21T14:46:01Z",
+          "agent/QMP-6": "2026-12-22T17:06:24Z",
+          "agent/QMP-9": "2026-12-21T15:51:28Z",
+          "release/1.0.6": "2026-12-09T12:54:04Z"
+        }
       },
       "releases_live": false,
       "site_live": false
@@ -3334,30 +3348,20 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-09T03:03:14Z",
+      "pushed_at": "2026-12-22T16:51:26Z",
       "github_url": "https://github.com/ebpro/gitops",
       "branches": [
-        "fix/sonarqube-265-reset",
-        "fix/sonarqube-267-e1-stock",
-        "fix/sonarqube-267-web-skew-test",
-        "fix/sonarqube-267-webapp-only-test",
+        "agent/OPS-49",
+        "agent/OPS-51",
+        "agent/chore-stale-ebpro-comment",
         "fix/sonarqube-db-pg18",
-        "fix/sq-jdbc-secret-source",
         "preservation/arc-kyverno-arm64-taint",
         "preservation/arc-kyverno-arm64-taint-2026-09-12",
         "preservation/open-webui-sso-remediation-2026-09-12",
         "preservation/opencode-sota-7a05f7b-20260912T182320Z",
         "preservation/sonarqube-267-empty-projects-2026-09-12",
-        "renovate/argoproj-argo-cd-3.x",
-        "renovate/busybox-1.x",
-        "renovate/docker.io-gitea-gitea-1.x",
-        "renovate/docker.io-sonatype-nexus3-3.x",
-        "renovate/ghcr.io-open-telemetry-opentelemetry-operator-target-allocator-0.x",
-        "renovate/hashicorp-vault-1.x",
-        "renovate/mongo-4.x",
-        "renovate/postgres-16.x",
-        "renovate/quay.io-keycloak-keycloak-26.x",
-        "renovate/quay.io-microcks-microcks-postman-runtime-0.x"
+        "renovate/mongo-9.x",
+        "renovate/postgres-19.x"
       ],
       "latest_vtag": null,
       "dates": {
@@ -3365,18 +3369,17 @@
         "latest": null,
         "stable": null,
         "branches": {
-          "fix/sonarqube-265-reset": "2026-09-16T06:52:45Z",
-          "fix/sonarqube-267-e1-stock": "2026-09-15T08:06:18Z",
-          "fix/sonarqube-267-web-skew-test": "2026-09-14T07:00:08Z",
-          "fix/sonarqube-267-webapp-only-test": "2026-09-14T08:54:46Z",
+          "agent/OPS-49": "2026-12-20T08:21:00Z",
+          "agent/OPS-51": "2026-12-20T08:02:47Z",
+          "agent/chore-stale-ebpro-comment": "2026-12-20T11:42:19Z",
           "fix/sonarqube-db-pg18": "2026-09-16T17:01:13Z",
-          "fix/sq-jdbc-secret-source": "2026-09-18T22:19:43Z",
           "preservation/arc-kyverno-arm64-taint": "2026-09-14T10:49:47Z",
           "preservation/arc-kyverno-arm64-taint-2026-09-12": "2026-09-12T19:58:17Z",
           "preservation/open-webui-sso-remediation-2026-09-12": "2026-09-12T20:19:17Z",
           "preservation/opencode-sota-7a05f7b-20260912T182320Z": "2026-09-12T18:23:28Z",
           "preservation/sonarqube-267-empty-projects-2026-09-12": "2026-09-12T20:49:24Z",
-          "renovate/argoproj-argo-cd-3.x": "2026-11-09T03:02:41Z"
+          "renovate/mongo-9.x": "2026-12-21T03:23:22Z",
+          "renovate/postgres-19.x": "2026-12-21T03:23:31Z"
         }
       },
       "releases_live": false,
@@ -3398,7 +3401,7 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-01T06:40:23Z",
+      "pushed_at": "2026-12-20T14:43:03Z",
       "github_url": "https://github.com/ebpro/jupyter-base",
       "branches": [
         "feat/kotlin-kernel",
@@ -3413,7 +3416,7 @@
       "latest_vtag": "v1.3.42",
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-01T06:40:23Z",
+        "latest": "2026-11-07T14:33:34Z",
         "stable": "2026-10-31T07:19:51Z",
         "branches": {
           "feat/kotlin-kernel": "2026-10-13T17:24:28Z",
@@ -3515,11 +3518,15 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-07T16:43:44Z",
+      "pushed_at": "2026-12-22T17:39:55Z",
       "github_url": "https://github.com/ebpro/quarkus-ci-runner",
       "branches": [
+        "agent/OPS-62",
+        "agent/OPS-62-arg-scope",
+        "agent/OPS-62-preheat",
+        "agent/OPS-62-preheat-fix",
         "dependabot/github_actions/actions/setup-python-7",
-        "dependabot/github_actions/docker/login-action-4.7.0",
+        "dependabot/github_actions/docker/login-action-4.8.0",
         "feat/ci-agents-from-config-repo",
         "fix/grype-db-harbor-cache",
         "fix/grype-dbsync-docker-config",
@@ -3531,8 +3538,12 @@
         "latest": null,
         "stable": null,
         "branches": {
+          "agent/OPS-62": "2026-12-21T18:43:05Z",
+          "agent/OPS-62-arg-scope": "2026-12-22T10:49:44Z",
+          "agent/OPS-62-preheat": "2026-12-22T09:46:02Z",
+          "agent/OPS-62-preheat-fix": "2026-12-22T10:37:55Z",
           "dependabot/github_actions/actions/setup-python-7": "2026-10-31T05:23:13Z",
-          "dependabot/github_actions/docker/login-action-4.7.0": "2026-10-31T05:23:06Z",
+          "dependabot/github_actions/docker/login-action-4.8.0": "2026-11-14T05:22:46Z",
           "feat/ci-agents-from-config-repo": "2026-11-06T14:26:57Z",
           "fix/grype-db-harbor-cache": "2026-10-20T08:22:59Z",
           "fix/grype-dbsync-docker-config": "2026-10-27T08:40:44Z",
@@ -3585,7 +3596,7 @@
       "status": "active",
       "formation": "",
       "filiere": "",
-      "pushed_at": "2026-11-10T11:30:46Z",
+      "pushed_at": "2026-12-21T14:25:41Z",
       "github_url": "https://github.com/ebpro/_quarto-utils",
       "branches": [
         "chore/bump-solen-quarto-full-56784a2",
@@ -3641,11 +3652,11 @@
         "verify/dispatch-minrepro",
         "verify/minrepro-v5a"
       ],
-      "latest_vtag": "v1.3.45",
+      "latest_vtag": "v1.3.50",
       "dates": {
         "latest_ref": "develop",
-        "latest": "2026-11-10T11:18:47Z",
-        "stable": "2026-11-01T09:38:37Z",
+        "latest": "2026-12-21T14:25:21Z",
+        "stable": "2026-11-19T07:37:26Z",
         "branches": {
           "chore/bump-solen-quarto-full-56784a2": "2026-10-31T16:09:54Z",
           "ci/converge-solen-68c5fb9": "2026-10-21T01:24:00Z",

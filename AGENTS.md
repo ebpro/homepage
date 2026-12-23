@@ -18,6 +18,8 @@
 - Les liens de preview par branche sont sondes **au moment du build** : un lien n'est propose vers le site de rendu que si la page correspondante est effectivement vivante. La regle de vivabilite est une signature de corps (marqueur Quarto ou taille minimale), pas un statut.
 - Consequence assumee et durable : les octets produits **dependent du moment du build**, parce que l'etat sonde change avec les publications des cours. La comparaison d'empreinte entre le poste de build et le fichier servi reste l'autorite de publication ; une comparaison entre deux machines differentes ne vaut que le jour meme.
 
+- La capture versionnee de `astro/src/data/manifest.json` n'est qu'un **repli de developpement** : la CI execute `npm run data` avant chaque build, elle est donc ecrasee par une capture fraiche au moment du build et jamais consomme en l'etat. Actualisation manuelle : `npm run data`, puis committer le resultat ; ne jamais editer ce fichier a la main. L'URL source de rafraichissement et les exclusions (`astro/src/data/exclusions.mjs`) ne changent pas.
+
 ## Regles de production et de CI
 
 - Le pool d'execution est l'ensemble auto-helberge de l'organisation. La construction doit rester reproductible entre machines : les dates affichees se forment dans un fuseau explicite, jamais dans celui de l'hte.
