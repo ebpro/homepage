@@ -169,6 +169,38 @@ jobs:
           done
           echo "✅ live publish verified: both pages byte-identical to the local build"
 
+      - name: Notify Teaching room (Matrix)
+        # TCH-27: single fail-safe publication notice per successful deploy.
+        # Non-PR only (same gate as the deploy steps); runs after the live
+        # sha256 verification, before the always() SSH-key cleanup.
+        # URL = public homepage path used by the verification step above.
+        if: success() && github.event_name != 'pull_request'
+        continue-on-error: true
+        env:
+          MATRIX_TOKEN: ${{ secrets.MATRIX_TEACHING_TOKEN }}
+          MATRIX_ROOM_ID: ${{ vars.MATRIX_TEACHING_ROOM_ID }}
+        run: |
+          set -euo pipefail
+          if [ -z "${MATRIX_TOKEN:-}" ] || [ -z "${MATRIX_ROOM_ID:-}" ]; then
+            echo "::notice::Matrix notification skipped: MATRIX_TEACHING_TOKEN (secret) or MATRIX_TEACHING_ROOM_ID (variable) not set (OPS-69 pending)."
+            exit 0
+          fi
+          SHORT_SHA="${GITHUB_SHA:0:7}"
+          REPO_NAME="${GITHUB_REPOSITORY#*/}"
+          SLUG="${GITHUB_REPOSITORY//\//-}"
+          TXN="tch27-${SLUG}-${GITHUB_RUN_ID}-build-check-deploy"
+          SERVER="https://matrix.famillebruno.net:8443"
+          URL="https://bruno.univ-tln.fr/homepage/"
+          BODY="📚 ${REPO_NAME} — ${GITHUB_REF_NAME} @ ${SHORT_SHA} → ${URL}"
+          ESC="${BODY//\\/\\\\}"; ESC="${ESC//\"/\\\"}"
+          PAYLOAD="{\"body\":\"${ESC}\",\"msgtype\":\"m.text\"}"
+          HTTP="$(curl -sS --connect-timeout 5 --max-time 20 -o /dev/null -w '%{http_code}' -X PUT -H "Authorization: Bearer ${MATRIX_TOKEN}" -H 'Content-Type: application/json' -d "$PAYLOAD" "${SERVER}/_matrix/client/v3/rooms/${MATRIX_ROOM_ID}/send/m.room.message/${TXN}" || echo 000)"
+          if [ "$HTTP" = "200" ]; then
+            echo "::notice::Matrix notification sent (txn ${TXN}, HTTP ${HTTP})."
+          else
+            echo "::warning::Matrix notification failed (HTTP ${HTTP}); publication unaffected."
+          fi
+
       - name: Remove SSH key
         # always(): the key must be removed from the persistent self-hosted
         # runner even when an earlier deploy step turned the job red (proven
